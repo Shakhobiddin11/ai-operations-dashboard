@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Operations Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>AI Operations Dashboard</h1>
+    <p>Live system data powered by public APIs</p>
+    <button onclick="refreshAll()">Refresh Data</button>
+</header>
+
+<div class="dashboard">
+
+    <div class="card" id="weather">
+        <h2>Weather</h2>
+        <p class="weather-text loading">Loading...</p>
+        <canvas id="weatherChart" style="max-height: 180px;"></canvas>
+    </div>
+
+    <div class="card" id="exchange">
+        <h2>Exchange Rates</h2>
+        <p class="loading">Loading...</p>
+    </div>
+
+    <div class="card" id="quote">
+        <h2>Quote of the Day</h2>
+        <p class="loading">Loading...</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
