@@ -1,5 +1,7 @@
 # AI Operations Dashboard
 
+![Dashboard Preview](./screenshot.png)
+
 A modern frontend dashboard that consumes multiple public APIs and visualizes live operational data using clean UI design and data charts.
 
 ---
